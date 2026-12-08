@@ -5,15 +5,29 @@ title: "Welcome to our landing page"
 ![](logo-mls.png)
 
 
-# Next meetup TBD: 
-We're currently looking at Dec - March as our core months. 
-Get in touch if you'd like to present or host an evening. 
+# Next meetup Thursday December 17th, 2026
+
+Will Matous will be talking about his project to build a virtual camera you can place anywhere in a scene. The test footage is of Will on a rock climb. 
+
+He’s trained a custom video transformer and used off-the-shelf state-of-the-art models to interpolate between footage from several real cameras. The goal is to let an operator put the camera anywhere in a virtual space and capture shots from any angle, including ones you’d never get a camera person into on a real wall.
+
+Some angles force the model to invent pixels that no camera actually recorded. That raises a question we’d like to put to the room: 
+In outdoor filmmaking, where does artistic license stop and AI slop start?
+Bring your opinions. This one’s for discussion as much as for listening.
+
+Free pizza!
+
+Easy Expense offices, 2nd Ave
+
+Talk 7–9pm, stick around and chat until 10pm
+
+Free tickets on Eventbrite!
 
 
 
 # Our last meetup was Wedneday 14th January 2026
 
-__Thor Veen__ will be presented on AI for Salmonids Conservation.
+__Thor Veen__ presented on AI for Salmonids Conservation.
 
 
 
